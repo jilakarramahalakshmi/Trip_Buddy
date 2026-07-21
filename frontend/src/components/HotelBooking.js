@@ -159,7 +159,7 @@ Thank you for visiting my website.
   const handleAskRemainingAi = async () => {
     setLoadingAi(true);
     try {
-      const res = await fetch("http://localhost:5001/followup", {
+      const res = await fetch("https://trip-buddy-66id.onrender.com/validate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

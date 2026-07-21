@@ -44,7 +44,7 @@ function ReviewFeedback({ destination, userName }) {
     setError("");
     console.log("Submitting review for:", destination);
     try {
-      const res = await fetch("http://localhost:5001/reviews", {
+      const res = await fetch("https://trip-buddy-66id.onrender.com/reviews", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

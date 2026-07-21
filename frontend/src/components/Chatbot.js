@@ -165,7 +165,8 @@ function Chatbot({ onBack, onBookTickets, language = "English" }) {
 
     try {
       // ✅ Validate input via backend before advancing
-      const valRes = await fetch("http://localhost:5001/validate", {
+      
+    const valRes = await fetch("https://trip-buddy-66id.onrender.com/validate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
